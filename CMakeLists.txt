@@ -28,7 +28,6 @@ set(PROJECT_SOURCES
     src/helper.cpp src/helper.h
     src/msi-ec_helper.cpp src/msi-ec_helper.h
     src/settings.cpp src/settings.h
-    src/resources.qrc
 )
 
 #TODO: use I18N_SOURCE_LANGUAGE in qt_standard_project_setup() for translation
@@ -61,6 +60,7 @@ qt_add_translations(mcontrolcenter
     LUPDATE_OPTIONS
         -no-obsolete
         -locations none
+	RESOURCE_PREFIX /i18n
 )
 
 add_subdirectory(src/helper ${CMAKE_BINARY_DIR}/helper)
