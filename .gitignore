@@ -32,6 +32,8 @@
 *.app
 
 *.user
+/MControlCenter*.ts
 /build/
 /scripts/*.tar.gz
+/scripts/error.txt
 /scripts/MControlCenter-*-bin/
