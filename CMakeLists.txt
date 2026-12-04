@@ -34,22 +34,22 @@ set(PROJECT_SOURCES
 #TODO: use I18N_SOURCE_LANGUAGE in qt_standard_project_setup() for translation
 #when buntu/mint ship qt6.8
 set(TS_FILES
-    i18n/MControlCenter_de_DE.ts
-    i18n/MControlCenter_en.ts
-    i18n/MControlCenter_es.ts
-    i18n/MControlCenter_eu.ts
-    i18n/MControlCenter_fi_FI.ts
-    i18n/MControlCenter_fr.ts
-    i18n/MControlCenter_hu.ts
-    i18n/MControlCenter_it.ts
-    i18n/MControlCenter_nb.ts
-    i18n/MControlCenter_nl_NL.ts
-    i18n/MControlCenter_pt_BR.ts
-    i18n/MControlCenter_pt_PT.ts
-    i18n/MControlCenter_ru.ts
-    i18n/MControlCenter_tr.ts
-    i18n/MControlCenter_vi.ts
-    i18n/MControlCenter_zh_CN.ts
+    src/i18n/MControlCenter_de_DE.ts
+    src/i18n/MControlCenter_en.ts
+    src/i18n/MControlCenter_es.ts
+    src/i18n/MControlCenter_eu.ts
+    src/i18n/MControlCenter_fi_FI.ts
+    src/i18n/MControlCenter_fr.ts
+    src/i18n/MControlCenter_hu.ts
+    src/i18n/MControlCenter_it.ts
+    src/i18n/MControlCenter_nb.ts
+    src/i18n/MControlCenter_nl_NL.ts
+    src/i18n/MControlCenter_pt_BR.ts
+    src/i18n/MControlCenter_pt_PT.ts
+    src/i18n/MControlCenter_ru.ts
+    src/i18n/MControlCenter_tr.ts
+    src/i18n/MControlCenter_vi.ts
+    src/i18n/MControlCenter_zh_CN.ts
 )
 
 qt_add_executable(mcontrolcenter
